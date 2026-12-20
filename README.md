@@ -1,6 +1,6 @@
 ## Hi, I'm Andrija Đurđević
 
-I'm a software engineer and data scientist from Zagreb with a master's degree in Computer Science and
+I'm a software engineer from Zagreb with a master's degree in Computer Science and
 Mathematics from the Faculty of Science (PMF), University of Zagreb (2025), where I also did my bachelor's
 in Mathematics. During my studies I worked at several organisations in the field of computing.
 
